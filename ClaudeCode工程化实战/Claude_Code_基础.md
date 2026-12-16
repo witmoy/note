@@ -28,7 +28,7 @@ curl -fsSL https://claude.ai/install.sh | bash
 
 ```text
 ANTHROPIC_BASE_URL=https://api.deepseek.com/anthropic
-ANTHROPIC_API_KEY=sk-7753d355fef94fa5856dd73afc1b18ae
+ANTHROPIC_API_KEY=YOUR_DEEPSEEK_API_KEY
 ```
 
 - 设置claude跳过登录
